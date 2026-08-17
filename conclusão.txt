@@ -1,0 +1,11 @@
+# Conclusão
+
+A seleção de features ajudou a diminuir informações redundantes nos dados.
+
+A remoção da variável `nota_anterior` reduziu a colinearidade com `horas_estudo`.
+
+A criação da feature `engajamento_total` reuniu informações de frequência e participação em uma única variável.
+
+O PCA também permitiu reduzir a dimensionalidade dos dados, mantendo as principais informações.
+
+Essas técnicas podem ajudar na preparação dos dados para modelos de Machine Learning e contribuir para uma melhor generalização.

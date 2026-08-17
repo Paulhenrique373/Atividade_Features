@@ -1,0 +1,21 @@
+# Relatório — Seleção e Criação de Features
+
+Nesta atividade foi utilizada uma base de dados simulada de estudantes.
+Foram analisadas as variáveis horas de estudo, exercícios, frequência, participação e nota anterior.
+Primeiramente, foi realizada uma análise de correlação entre as variáveis.
+A análise serviu para identificar possíveis relações fortes entre os dados.
+Foi identificada uma relação entre horas de estudo e nota anterior.
+Por apresentarem informações relacionadas, foi considerada a possibilidade de reduzir a redundância.
+A variável nota_anterior foi removida para diminuir a colinearidade.
+A variável horas_estudo foi mantida por representar diretamente o tempo de estudo do estudante.
+Também foi criada uma nova feature chamada engajamento_total.
+Essa feature foi criada somando frequência e participação.
+A combinação permite representar o nível de engajamento do estudante em uma única variável.
+Depois disso, os dados foram padronizados para a aplicação do PCA.
+O PCA foi utilizado para reduzir a dimensionalidade das variáveis.
+A técnica transforma as variáveis originais em componentes principais.
+Com isso, é possível representar os dados usando menos dimensões.
+A seleção de features ajuda a diminuir informações redundantes.
+Isso pode contribuir para melhorar a generalização de modelos de Machine Learning.
+A redução de dimensionalidade também pode facilitar o trabalho com conjuntos de dados maiores.
+Assim, as técnicas utilizadas ajudaram a organizar e preparar os dados para um possível modelo preditivo.
